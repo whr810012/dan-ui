@@ -1,6 +1,6 @@
 # dan-ui 组件路线图
 
-> 当前基线：仓库 **`2.51.0`（待发布）**｜npm 公开发布以 registry 为准（当前 `2.50.0`，2026-11-03 发布）。  
+> 当前基线：仓库 **`2.51.0`（已发布）**｜npm `@dandan-ui/ui` / `@dandan-ui/theme` `latest` = `2.51.0`（2026-11-18）。  
 > **完整开发完成定义与排期：** [`plans/2026-11-03-completion-plan.md`](./plans/2026-11-03-completion-plan.md)  
 > **当前收尾计划：** [`plans/2026-11-13-next-development.md`](./plans/2026-11-13-next-development.md)
 
@@ -11,8 +11,8 @@
 
 ## 现状一句话
 
-中后台常用面 + AI 壳 + RichText 已齐（103 组件）。**M0–M1 已完成；M2 的 npm 2.x 发布已完成（`2.50.0`）。**  
-当前收尾 = **发布 `2.51.0` 同步 11-04～11-06 的仓库增量 + 打 2.x Release tag + 文档叙述对齐**。
+中后台常用面 + AI 壳 + RichText 已齐（103 组件）。**M0–M2 已完成；`2.51.0` 已同步发布到 npm。**  
+当前维护 = bugfix / 文档 / 测试 / 小增强；下一版按需 bump，不再把「发 2.51」当收尾阻塞项。
 
 ## 已覆盖（按文档侧栏）
 
@@ -37,8 +37,8 @@
 
 | 类型 | 示例 |
 |------|------|
-| P0 发版收尾 | `2.51.0` 同步发布、CI 转绿、2.x Release tag |
-| P1 深度 | AI 叶子组件冒烟、Form/Table/Select 边界、a11y、暗色回归 |
-| P2 工程 | 按组件 CSS、视觉回归、Nuxt/starter 示例 |
+| P0 发版收尾 | ~~`2.51.0` 同步发布 + Release tag~~（已完成） |
+| P1 深度 | AI 叶子组件冒烟、Form/Table/Select 边界、a11y、暗色回归（多项已入库） |
+| P2 工程 | 按组件 CSS（已产出 `dist/styles/*`）、视觉回归、Nuxt/starter 示例；确认 npm 包内含按需样式 |
 
 发版前抽检见 [发布与视觉清单](/guide/checklist)。
